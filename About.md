@@ -3,7 +3,7 @@ This project's focus is on linked lists. Every segment (Red/Blue square) is an o
 ## Controls
 Avoid colliding into the opposite player's bike trail!
 
-Red Bike Controls
+### Red Bike Controls
 Move: W, A, S, D
-Blue Bike Controls
+### Blue Bike Controls
 Move: Arrow Keys
